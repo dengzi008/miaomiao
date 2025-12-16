@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>拯救猫猫 - 挑战游戏</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="game-header">
+            <h1>🐱 拯救猫猫 🐱</h1>
+            <div class="game-info">
+                <div class="score-board">
+                    <span>得分: <span id="score">0</span></span>
+                </div>
+                <div class="timer-board">
+                    <span>时间: <span id="timer">02:00</span></span>
+                </div>
+                <div class="lives-board">
+                    <span>生命: <span id="lives">❤️❤️❤️</span></span>
+                </div>
+            </div>
+        </div>
+
+        <div class="game-board" id="gameBoard">
+            <!-- 游戏格子将通过JavaScript动态生成 -->
+        </div>
+
+        <div class="game-controls">
+            <button id="startBtn" class="btn-start">开始游戏</button>
+            <button id="restartBtn" class="btn-restart" style="display: none;">重新开始</button>
+        </div>
+
+        <!-- 游戏结束/成功弹窗 -->
+        <div id="gameOverlay" class="overlay" style="display: none;">
+            <div class="overlay-content">
+                <div id="successMessage" class="success-message" style="display: none;">
+                    <div class="cat-icon">🐱</div>
+                    <h2>挑战成功！</h2>
+                    <p>猫猫对你表达了感谢 ❤️</p>
+                    <p class="final-score">最终得分: <span id="finalScore">0</span></p>
+                    <button id="restartBtnOverlay" class="btn-restart">再来一次</button>
+                </div>
+                <div id="failMessage" class="fail-message" style="display: none;">
+                    <div class="bomb-icon">💣</div>
+                    <h2>游戏结束</h2>
+                    <p id="failReason">你点中了炸弹！</p>
+                    <p class="final-score">最终得分: <span id="failScore">0</span></p>
+                    <button id="restartBtnOverlayFail" class="btn-restart">再来一次</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
